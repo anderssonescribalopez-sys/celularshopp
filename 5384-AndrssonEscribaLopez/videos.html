@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CelularShop - Videos</title>
+  <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+  <link rel="stylesheet" href="estilo.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="img/logo.png" alt="CelularShop logo" class="logo"><span class="brand-text">CelularShop</span></a>
+
+      <nav class="main-nav" role="navigation" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+          <li><a href="blog.html"><i class="fas fa-newspaper"></i> Blog</a></li>
+          <li><a href="galeria.html"><i class="fas fa-images"></i> Galería</a></li>
+          <li><a href="videos.html" class="active"><i class="fas fa-video"></i> Videos</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-social">
+        <a href="https://www.facebook.com/apple/?locale=es_LA" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://x.com/Apple?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor" aria-label="X"><i class="fa-brands fa-square-x-twitter"></i></a>
+        <a href="https://www.instagram.com/apple/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.youtube.com/@Apple" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content" role="main">
+    <h1>Videos</h1>
+    <p class="subtitle">Reseñas, unboxings y tutoriales.</p>
+
+    <section class="videos-grid" aria-label="Videos">
+      <div class="video-wrap">
+        <div class="responsive-video">
+          <!-- Video de referencia del PDF (YouTube) -->
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/_-AS5DtDeqs?si=dErPBEuVBJB1v4uv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <h4>Iphone17</h4>
+      </div>
+
+      <div class="video-wrap">
+        <div class="responsive-video">
+          <!-- Ejemplo Vimeo -->
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/Gg_ncsRWboo?si=uG5uUMNk1o4hOxFm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <h4>Iphone15</h4>
+      </div>
+
+      <div class="video-wrap">
+        <div class="responsive-video">
+          <!-- Ejemplo con etiqueta video (local, opcional) -->
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/NoBcsp0B408?si=YOZxstUoCrN3Ah5y" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <h4>unboxing</h4>
+      </div>
+      
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><div><strong>CelularShop</strong><p>Videos</p></div><nav class="footer-links"><a href="index.html">Inicio</a></nav></div>
+    <div class="credit">© <span id="year-videos"></span> CelularShop — nosequeponer</div>
+  </footer>
+  
+
+  <script>document.getElementById('year-videos').textContent = new Date().getFullYear();</script>
+</body>
+</html>

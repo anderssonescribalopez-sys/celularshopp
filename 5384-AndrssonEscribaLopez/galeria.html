@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CelularShop - Galería</title>
+  <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+  <link rel="stylesheet" href="estilo.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="img/logo.png" alt="CelularShop logo" class="logo"><span class="brand-text">CelularShop</span></a>
+
+      <nav class="main-nav" role="navigation" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+          <li><a href="blog.html"><i class="fas fa-newspaper"></i> Blog</a></li>
+          <li><a href="galeria.html" class="active"><i class="fas fa-images"></i> Galería</a></li>
+          <li><a href="videos.html"><i class="fas fa-video"></i> Videos</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-social">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Galería de Modelos</h1>
+    <p class="subtitle">Pasa el cursor sobre las imágenes para ver el efecto.</p>
+
+    <section class="gallery" aria-label="Galería de celulares">
+      <figure class="gallery-item">
+        <img src="img/phone1.jpg" alt="Smart A1">
+        <figcaption>Iphone15 — 128GB</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="img/phone2.jpg" alt="Smart B2">
+        <figcaption>Smart B2 — AMOLED</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="img/phone3.jpg" alt="Smart C3">
+        <figcaption>Smart C3 — Batería 6000mAh</figcaption>
+      </figure>
+
+      <!-- duplica figuras si necesitas más -->
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><div><strong>CelularShop</strong><p>Galería</p></div><nav class="footer-links"><a href="index.html">Inicio</a></nav></div>
+    <div class="credit">© <span id="year-gal"></span> CelularShop — popopopipipi</div>
+  </footer>
+
+  <script>document.getElementById('year-gal').textContent = new Date().getFullYear();</script>
+</body>
+</html>

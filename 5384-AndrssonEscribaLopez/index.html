@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>CelularShop - Inicio</title>
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="estilo.css" />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+</head>
+
+<body>
+    <header class="site-header" role="banner">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="Inicio CelularShop">
+                <img src="img/logo.png" alt="CelularShop logo" class="logo">
+                <span class="brand-text">CelularShop</span>
+            </a>
+
+            <nav class="main-nav" role="navigation" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="index.html" class="active"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li><a href="blog.html"><i class="fas fa-newspaper"></i> Blog</a></li>
+                    <li><a href="galeria.html"><i class="fas fa-images"></i> Galería</a></li>
+                    <li><a href="videos.html"><i class="fas fa-video"></i> Videos</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-social">
+                <a href="https://www.facebook.com/apple/?locale=es_LA" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/apple/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.youtube.com/results?search_query=apple" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="portada" aria-label="Portada principal">
+            <div class="hero-content container">
+                <h1>CelularShop</h1>
+                <p class="subtitle">Los mejores smartphones — garantía, accesorios y soporte técnico.</p>
+                <div class="hero-cta">
+                    <a class="cta" href="galeria.html">Ver modelos</a>
+                    <a class="cta ghost" href="blog.html">Consejos de compra</a>
+                </div>
+            </div>
+
+            <div class="bottom-icons" aria-hidden="false">
+                <a href="https://www.facebook.com/apple/?locale=es_LA" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/apple/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/Apple?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor" aria-label="Twitter"><i class="fa-brands fa-square-x-twitter"></i></a>
+                <a href="https://www.youtube.com/@Apple" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </section>
+
+        <section class="features container" aria-label="Características">
+            <article class="feature">
+                <h3>Entrega rápida</h3>
+                <p>Envíos 24–48 horas a nivel nacional.</p>
+            </article>
+
+            <article class="feature">
+                <h3>Garantía oficial</h3>
+                <p>Soporte técnico y repuestos originales.</p>
+            </article>
+
+            <article class="feature">
+                <h3>Financiamiento</h3>
+                <p>Pagos a cuotas con tarjeta y promociones.</p>
+            </article>
+        </section>
+
+        <section class="highlight container" aria-label="Top ventas">
+            <h2>Top ventas</h2>
+            <div class="top-grid">
+                <div class="card">
+                    <img src="img/phone1.jpg" alt="Smart A1">
+                    <div class="card-body">
+                        <h4>Iphone15</h4>
+                        <p>128 GB • Dual cámara</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="img/phone2.jpg" alt="Smart B2">
+                    <div class="card-body">
+                        <h4>Smart B2</h4>
+                        <p>Pantalla AMOLED • Carga rápida</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="img/phone3.jpg" alt="Smart C3">
+                    <div class="card-body">
+                        <h4>Smart C3</h4>
+                        <p>Batería 6000mAh • Resistente al agua</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="container footer-inner">
+            <div class="footer-left">
+                <strong>CelularShop</strong>
+                <p>Av.La Molina 123, Ciudad — Tel: (01) 123-4567</p>
+            </div>
+            <nav class="footer-links" aria-label="Enlaces de pie">
+                <a href="index.html">Inicio</a>
+                <a href="blog.html">Blog</a>
+                <a href="galeria.html">Galería</a>
+                <a href="videos.html">Videos</a>
+            </nav>
+        </div>
+        <div class="credit">© <span id="year-main"></span> CelularShop — Hola profe</div>
+    </footer>
+
+    <script>document.getElementById('year-main').textContent = new Date().getFullYear();</script>
+</body>
+
+</html>
